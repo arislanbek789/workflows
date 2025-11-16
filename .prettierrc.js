@@ -1,3 +1,7 @@
+/* eslint-disable no-undef */
+/* eslint-env node */
+
+
 module.exports = {
   printWidth: 100,
   tabWidth: 2,
